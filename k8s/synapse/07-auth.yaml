@@ -1,0 +1,15 @@
+---
+# AuthorizationPolicy - 允许外部访问 (暂时禁用认证进行开发)
+apiVersion: security.istio.io/v1beta1
+kind: AuthorizationPolicy
+metadata:
+  name: synapse-auth
+  namespace: matrix
+spec:
+  selector:
+    matchLabels:
+      app: synapse
+  action: ALLOW
+  rules:
+    # 开发阶段允许所有请求
+    - {}

@@ -1,0 +1,414 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:2:1-60:12
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:2:1-60:12
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:2:1-60:12
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:2:1-60:12
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/tobby/.gradle/caches/transforms-3/87ed764a26a034dc76c0f9478483a001/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/tobby/.gradle/caches/transforms-3/f77c9021d785eefaaef058db94005e90/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/tobby/.gradle/caches/transforms-3/b97389049847ae0c8cdc278e12ac9fa8/transformed/navigation-common-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/tobby/.gradle/caches/transforms-3/6b993f1f26d038832f3a6cd0b60f8bba/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/tobby/.gradle/caches/transforms-3/d74505b60d3be0d1b20c45991ed6d7ca/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/tobby/.gradle/caches/transforms-3/70e034f6d7656f5cc4f816c288d571f3/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/tobby/.gradle/caches/transforms-3/49f4d29d13d2a4788e8741f4f2096db9/transformed/navigation-compose-2.7.7/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/tobby/.gradle/caches/transforms-3/72b37021144ce44bc43de95bb586b396/transformed/material3-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/9bff079c5f45bc404d9051374000683b/transformed/material-icons-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/6f34f9dcbe5117b25f3fdda4003ade10/transformed/material-icons-extended-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/67a288bb72835c754492e084de316544/transformed/material-ripple-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/3285beb20834552f66cfb85f3a437a4e/transformed/foundation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/d082210b6332df8d6a406d8dc83c3371/transformed/foundation-layout-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/ec2ca28813a2eb49551f278f1825b092/transformed/animation-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/ebdad6f5673d338d31867e002e3e6d27/transformed/animation-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/1ee8bbbfe65cddc11d4aff8a16e50a25/transformed/ui-unit-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/eab268cacf9dcdb2b352866f6c8c3726/transformed/ui-geometry-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/05be9ab5fcc379cad411a173cba0be0d/transformed/ui-util-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/110f88148c1202878752ab32e01519c7/transformed/ui-text-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/e7bfe1922eba89d7a3e1e1174d2d3acc/transformed/ui-tooling-preview-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/b571595087773839c0ea0510d51817c3/transformed/ui-graphics-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:17:1-28:12
+MERGED from [com.google.dagger:hilt-android:2.51.1] /home/tobby/.gradle/caches/transforms-3/7f13066633fb24824a3c1c6c94d125b0/transformed/hilt-android-2.51.1/AndroidManifest.xml:16:1-19:12
+MERGED from [androidx.fragment:fragment:1.5.1] /home/tobby/.gradle/caches/transforms-3/479237651042e135397c79305a6a9f29/transformed/fragment-1.5.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.activity:activity:1.9.0] /home/tobby/.gradle/caches/transforms-3/a171eab5eac6f3cca08133ab44da8e92/transformed/activity-1.9.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity-ktx:1.9.0] /home/tobby/.gradle/caches/transforms-3/0a94a573590b9d6e14c5e9ef442c6346/transformed/activity-ktx-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.activity:activity-compose:1.9.0] /home/tobby/.gradle/caches/transforms-3/545fc0b844fac2ca2118e4aecd462ac4/transformed/activity-compose-1.9.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/tobby/.gradle/caches/transforms-3/746dfe364405843b867004d5f973ee82/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/tobby/.gradle/caches/transforms-3/2263b9237cabdaac65c48eebc32fec2c/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /home/tobby/.gradle/caches/transforms-3/e8da10939565277aa429db290ab6ec04/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/9c8339c6d7832be1de6cdc5c55ff8280/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/tobby/.gradle/caches/transforms-3/bf9d0d8eb2045bbc8f1bd4674d438507/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/tobby/.gradle/caches/transforms-3/3e7300e222c1c031e031b576da486eb8/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/tobby/.gradle/caches/transforms-3/54b0cbe12cd011acf91f9db57405e153/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/tobby/.gradle/caches/transforms-3/3e107fd6ce2e727b84a0eac3c1362bde/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/tobby/.gradle/caches/transforms-3/617a37090d37d0b186a715658f47d5f2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/tobby/.gradle/caches/transforms-3/11cd18032a17041c52be1c3d3226ed62/transformed/lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/6eb6668416a9b8464696418e542f2af1/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/cceeb1ed7919fceb2bdbec84d660ab40/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/tobby/.gradle/caches/transforms-3/9a366765919c1e6a10a9db4e950037c8/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/6041a65c00346a787ba82d376eee816d/transformed/ui-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/tobby/.gradle/caches/transforms-3/9cba4426a265cb82b3da7ee221a3aa39/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.autofill:autofill:1.0.0] /home/tobby/.gradle/caches/transforms-3/68b1a84498a306c8dffca763dfab7d6a/transformed/autofill-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview:1.0.0] /home/tobby/.gradle/caches/transforms-3/8ebd82677a0705321fb135158ac2a6e7/transformed/customview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/tobby/.gradle/caches/transforms-3/64de81d254ebbe8377cb07ed97e54146/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.1] /home/tobby/.gradle/caches/transforms-3/fa0bfeb46997455124ef487f875a9eb2/transformed/core-ktx-1.13.1/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/3d28fae08e05b04e90a3d8ccac726d30/transformed/runtime-saveable-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/4a4826c0e415115750ec4f427bbf4a98/transformed/runtime-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/tobby/.gradle/caches/transforms-3/01620ea38ade21c1abeff605deee1a12/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tobby/.gradle/caches/transforms-3/9c7cd30cfe207504a83ac5f89ae315fc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/tobby/.gradle/caches/transforms-3/b1455cc0a8d49d2f8c2900d822e9664d/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/tobby/.gradle/caches/transforms-3/372df235073109d9ecf3ca09895307fd/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /home/tobby/.gradle/caches/transforms-3/c071c6de0934351dc9079f9317297d6b/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /home/tobby/.gradle/caches/transforms-3/7981933ea922973e7c9e12480db4eb44/transformed/dagger-lint-aar-2.51.1/AndroidManifest.xml:16:1-19:12
+	package
+		INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+	xmlns:tools
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:3:5-51
+	android:versionCode
+		INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:6:5-67
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:6:22-64
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:7:5-79
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:7:22-76
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:10:5-77
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:10:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_SPECIAL_USE
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:11:5-89
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:11:22-86
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:14:5-77
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:14:22-74
+application
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:16:5-59:19
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:16:5-59:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:22:5-26:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:28:5-89
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tobby/.gradle/caches/transforms-3/9c7cd30cfe207504a83ac5f89ae315fc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tobby/.gradle/caches/transforms-3/9c7cd30cfe207504a83ac5f89ae315fc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+	android:extractNativeLibs
+		INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:22:9-35
+	android:label
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:21:9-41
+	android:fullBackupContent
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:20:9-54
+	tools:targetApi
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:26:9-29
+	android:allowBackup
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:18:9-36
+	android:theme
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:23:9-48
+	android:networkSecurityConfig
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:24:9-69
+	android:dataExtractionRules
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:19:9-65
+	android:usesCleartextTraffic
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:25:9-45
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:17:9-38
+activity#com.company.enterprise.ui.MainActivity
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:28:9-47:20
+	android:launchMode
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:31:13-44
+	android:exported
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:30:13-36
+	android:theme
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:32:13-52
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:29:13-44
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:33:13-36:29
+action#android.intent.action.MAIN
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:34:17-69
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:34:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:35:17-77
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:35:27-74
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:callback+data:scheme:com.company.enterprise.oidc
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:39:13-46:29
+action#android.intent.action.VIEW
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:40:17-69
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:40:25-66
+category#android.intent.category.DEFAULT
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:41:17-76
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:41:27-73
+category#android.intent.category.BROWSABLE
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:42:17-78
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:42:27-75
+data
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:43:17-45:47
+	android:host
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:45:21-44
+	android:scheme
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:44:21-65
+service#com.company.enterprise.manager.EnterpriseVpnService
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:50:9-58:19
+	android:exported
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:52:13-37
+	android:permission
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:54:13-69
+	android:foregroundServiceType
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:53:13-55
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:51:13-57
+intent-filter#action:name:android.net.VpnService
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:55:13-57:29
+action#android.net.VpnService
+ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:56:17-65
+	android:name
+		ADDED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml:56:25-62
+uses-sdk
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/tobby/.gradle/caches/transforms-3/87ed764a26a034dc76c0f9478483a001/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation-compose:1.2.0] /home/tobby/.gradle/caches/transforms-3/87ed764a26a034dc76c0f9478483a001/transformed/hilt-navigation-compose-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/tobby/.gradle/caches/transforms-3/f77c9021d785eefaaef058db94005e90/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.hilt:hilt-navigation:1.2.0] /home/tobby/.gradle/caches/transforms-3/f77c9021d785eefaaef058db94005e90/transformed/hilt-navigation-1.2.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/tobby/.gradle/caches/transforms-3/b97389049847ae0c8cdc278e12ac9fa8/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common:2.7.7] /home/tobby/.gradle/caches/transforms-3/b97389049847ae0c8cdc278e12ac9fa8/transformed/navigation-common-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/tobby/.gradle/caches/transforms-3/6b993f1f26d038832f3a6cd0b60f8bba/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-runtime:2.7.7] /home/tobby/.gradle/caches/transforms-3/6b993f1f26d038832f3a6cd0b60f8bba/transformed/navigation-runtime-2.7.7/AndroidManifest.xml:20:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/tobby/.gradle/caches/transforms-3/d74505b60d3be0d1b20c45991ed6d7ca/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-common-ktx:2.7.7] /home/tobby/.gradle/caches/transforms-3/d74505b60d3be0d1b20c45991ed6d7ca/transformed/navigation-common-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/tobby/.gradle/caches/transforms-3/70e034f6d7656f5cc4f816c288d571f3/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-runtime-ktx:2.7.7] /home/tobby/.gradle/caches/transforms-3/70e034f6d7656f5cc4f816c288d571f3/transformed/navigation-runtime-ktx-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/tobby/.gradle/caches/transforms-3/49f4d29d13d2a4788e8741f4f2096db9/transformed/navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.navigation:navigation-compose:2.7.7] /home/tobby/.gradle/caches/transforms-3/49f4d29d13d2a4788e8741f4f2096db9/transformed/navigation-compose-2.7.7/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/tobby/.gradle/caches/transforms-3/72b37021144ce44bc43de95bb586b396/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material3:material3-android:1.2.1] /home/tobby/.gradle/caches/transforms-3/72b37021144ce44bc43de95bb586b396/transformed/material3-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/9bff079c5f45bc404d9051374000683b/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-core-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/9bff079c5f45bc404d9051374000683b/transformed/material-icons-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/6f34f9dcbe5117b25f3fdda4003ade10/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-icons-extended-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/6f34f9dcbe5117b25f3fdda4003ade10/transformed/material-icons-extended-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/67a288bb72835c754492e084de316544/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.material:material-ripple-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/67a288bb72835c754492e084de316544/transformed/material-ripple-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/3285beb20834552f66cfb85f3a437a4e/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/3285beb20834552f66cfb85f3a437a4e/transformed/foundation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/d082210b6332df8d6a406d8dc83c3371/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.foundation:foundation-layout-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/d082210b6332df8d6a406d8dc83c3371/transformed/foundation-layout-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/ec2ca28813a2eb49551f278f1825b092/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-core-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/ec2ca28813a2eb49551f278f1825b092/transformed/animation-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/ebdad6f5673d338d31867e002e3e6d27/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.animation:animation-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/ebdad6f5673d338d31867e002e3e6d27/transformed/animation-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/1ee8bbbfe65cddc11d4aff8a16e50a25/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-unit-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/1ee8bbbfe65cddc11d4aff8a16e50a25/transformed/ui-unit-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/eab268cacf9dcdb2b352866f6c8c3726/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-geometry-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/eab268cacf9dcdb2b352866f6c8c3726/transformed/ui-geometry-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/05be9ab5fcc379cad411a173cba0be0d/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-util-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/05be9ab5fcc379cad411a173cba0be0d/transformed/ui-util-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/110f88148c1202878752ab32e01519c7/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-text-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/110f88148c1202878752ab32e01519c7/transformed/ui-text-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/e7bfe1922eba89d7a3e1e1174d2d3acc/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-tooling-preview-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/e7bfe1922eba89d7a3e1e1174d2d3acc/transformed/ui-tooling-preview-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/b571595087773839c0ea0510d51817c3/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-graphics-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/b571595087773839c0ea0510d51817c3/transformed/ui-graphics-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:20:5-44
+MERGED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:20:5-44
+MERGED from [com.google.dagger:hilt-android:2.51.1] /home/tobby/.gradle/caches/transforms-3/7f13066633fb24824a3c1c6c94d125b0/transformed/hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:hilt-android:2.51.1] /home/tobby/.gradle/caches/transforms-3/7f13066633fb24824a3c1c6c94d125b0/transformed/hilt-android-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [androidx.fragment:fragment:1.5.1] /home/tobby/.gradle/caches/transforms-3/479237651042e135397c79305a6a9f29/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.1] /home/tobby/.gradle/caches/transforms-3/479237651042e135397c79305a6a9f29/transformed/fragment-1.5.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.activity:activity:1.9.0] /home/tobby/.gradle/caches/transforms-3/a171eab5eac6f3cca08133ab44da8e92/transformed/activity-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.9.0] /home/tobby/.gradle/caches/transforms-3/a171eab5eac6f3cca08133ab44da8e92/transformed/activity-1.9.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] /home/tobby/.gradle/caches/transforms-3/0a94a573590b9d6e14c5e9ef442c6346/transformed/activity-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-ktx:1.9.0] /home/tobby/.gradle/caches/transforms-3/0a94a573590b9d6e14c5e9ef442c6346/transformed/activity-ktx-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] /home/tobby/.gradle/caches/transforms-3/545fc0b844fac2ca2118e4aecd462ac4/transformed/activity-compose-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.activity:activity-compose:1.9.0] /home/tobby/.gradle/caches/transforms-3/545fc0b844fac2ca2118e4aecd462ac4/transformed/activity-compose-1.9.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/tobby/.gradle/caches/transforms-3/746dfe364405843b867004d5f973ee82/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate-ktx:1.2.1] /home/tobby/.gradle/caches/transforms-3/746dfe364405843b867004d5f973ee82/transformed/savedstate-ktx-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/tobby/.gradle/caches/transforms-3/2263b9237cabdaac65c48eebc32fec2c/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /home/tobby/.gradle/caches/transforms-3/2263b9237cabdaac65c48eebc32fec2c/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/tobby/.gradle/caches/transforms-3/e8da10939565277aa429db290ab6ec04/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /home/tobby/.gradle/caches/transforms-3/e8da10939565277aa429db290ab6ec04/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/9c8339c6d7832be1de6cdc5c55ff8280/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/9c8339c6d7832be1de6cdc5c55ff8280/transformed/lifecycle-livedata-core-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/tobby/.gradle/caches/transforms-3/bf9d0d8eb2045bbc8f1bd4674d438507/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.7.0] /home/tobby/.gradle/caches/transforms-3/bf9d0d8eb2045bbc8f1bd4674d438507/transformed/lifecycle-livedata-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/tobby/.gradle/caches/transforms-3/3e7300e222c1c031e031b576da486eb8/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.7.0] /home/tobby/.gradle/caches/transforms-3/3e7300e222c1c031e031b576da486eb8/transformed/lifecycle-livedata-core-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/tobby/.gradle/caches/transforms-3/54b0cbe12cd011acf91f9db57405e153/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.7.0] /home/tobby/.gradle/caches/transforms-3/54b0cbe12cd011acf91f9db57405e153/transformed/lifecycle-viewmodel-savedstate-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/tobby/.gradle/caches/transforms-3/3e107fd6ce2e727b84a0eac3c1362bde/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.7.0] /home/tobby/.gradle/caches/transforms-3/3e107fd6ce2e727b84a0eac3c1362bde/transformed/lifecycle-viewmodel-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/tobby/.gradle/caches/transforms-3/617a37090d37d0b186a715658f47d5f2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.7.0] /home/tobby/.gradle/caches/transforms-3/617a37090d37d0b186a715658f47d5f2/transformed/lifecycle-runtime-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/tobby/.gradle/caches/transforms-3/11cd18032a17041c52be1c3d3226ed62/transformed/lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-compose:2.7.0] /home/tobby/.gradle/caches/transforms-3/11cd18032a17041c52be1c3d3226ed62/transformed/lifecycle-runtime-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/6eb6668416a9b8464696418e542f2af1/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/6eb6668416a9b8464696418e542f2af1/transformed/lifecycle-viewmodel-ktx-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/cceeb1ed7919fceb2bdbec84d660ab40/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime-ktx:2.7.0] /home/tobby/.gradle/caches/transforms-3/cceeb1ed7919fceb2bdbec84d660ab40/transformed/lifecycle-runtime-ktx-2.7.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/tobby/.gradle/caches/transforms-3/9a366765919c1e6a10a9db4e950037c8/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-compose:2.7.0] /home/tobby/.gradle/caches/transforms-3/9a366765919c1e6a10a9db4e950037c8/transformed/lifecycle-viewmodel-compose-2.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/6041a65c00346a787ba82d376eee816d/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.ui:ui-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/6041a65c00346a787ba82d376eee816d/transformed/ui-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/tobby/.gradle/caches/transforms-3/9cba4426a265cb82b3da7ee221a3aa39/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /home/tobby/.gradle/caches/transforms-3/9cba4426a265cb82b3da7ee221a3aa39/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.autofill:autofill:1.0.0] /home/tobby/.gradle/caches/transforms-3/68b1a84498a306c8dffca763dfab7d6a/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.autofill:autofill:1.0.0] /home/tobby/.gradle/caches/transforms-3/68b1a84498a306c8dffca763dfab7d6a/transformed/autofill-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.0.0] /home/tobby/.gradle/caches/transforms-3/8ebd82677a0705321fb135158ac2a6e7/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.0.0] /home/tobby/.gradle/caches/transforms-3/8ebd82677a0705321fb135158ac2a6e7/transformed/customview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/tobby/.gradle/caches/transforms-3/64de81d254ebbe8377cb07ed97e54146/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /home/tobby/.gradle/caches/transforms-3/64de81d254ebbe8377cb07ed97e54146/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.1] /home/tobby/.gradle/caches/transforms-3/fa0bfeb46997455124ef487f875a9eb2/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.1] /home/tobby/.gradle/caches/transforms-3/fa0bfeb46997455124ef487f875a9eb2/transformed/core-ktx-1.13.1/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/3d28fae08e05b04e90a3d8ccac726d30/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-saveable-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/3d28fae08e05b04e90a3d8ccac726d30/transformed/runtime-saveable-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/4a4826c0e415115750ec4f427bbf4a98/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.compose.runtime:runtime-android:1.6.5] /home/tobby/.gradle/caches/transforms-3/4a4826c0e415115750ec4f427bbf4a98/transformed/runtime-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/tobby/.gradle/caches/transforms-3/01620ea38ade21c1abeff605deee1a12/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /home/tobby/.gradle/caches/transforms-3/01620ea38ade21c1abeff605deee1a12/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tobby/.gradle/caches/transforms-3/9c7cd30cfe207504a83ac5f89ae315fc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /home/tobby/.gradle/caches/transforms-3/9c7cd30cfe207504a83ac5f89ae315fc/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/tobby/.gradle/caches/transforms-3/b1455cc0a8d49d2f8c2900d822e9664d/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /home/tobby/.gradle/caches/transforms-3/b1455cc0a8d49d2f8c2900d822e9664d/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/tobby/.gradle/caches/transforms-3/372df235073109d9ecf3ca09895307fd/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /home/tobby/.gradle/caches/transforms-3/372df235073109d9ecf3ca09895307fd/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/tobby/.gradle/caches/transforms-3/c071c6de0934351dc9079f9317297d6b/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /home/tobby/.gradle/caches/transforms-3/c071c6de0934351dc9079f9317297d6b/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /home/tobby/.gradle/caches/transforms-3/7981933ea922973e7c9e12480db4eb44/transformed/dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+MERGED from [com.google.dagger:dagger-lint-aar:2.51.1] /home/tobby/.gradle/caches/transforms-3/7981933ea922973e7c9e12480db4eb44/transformed/dagger-lint-aar-2.51.1/AndroidManifest.xml:18:3-42
+	android:targetSdkVersion
+		INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /home/tobby/project/mobile/app/src/main/AndroidManifest.xml
+activity#androidx.activity.ComponentActivity
+ADDED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:23:9-25:39
+	android:exported
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:25:13-36
+	android:name
+		ADDED from [androidx.compose.ui:ui-test-manifest:1.6.5] /home/tobby/.gradle/caches/transforms-3/a531990d4477a7e90eed13a1272c3d23/transformed/ui-test-manifest-1.6.5/AndroidManifest.xml:24:13-63
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /home/tobby/.gradle/caches/transforms-3/c22518937ea76165693a3ac1e0c87577/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /home/tobby/.gradle/caches/transforms-3/752f8c0bce6ac4faa7d6bcf6f9927cce/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.7.0] /home/tobby/.gradle/caches/transforms-3/4902a5e300bf21a4ca929b10116b09ef/transformed/lifecycle-process-2.7.0/AndroidManifest.xml:30:17-78
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+permission#com.company.enterprise.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+uses-permission#com.company.enterprise.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.1] /home/tobby/.gradle/caches/transforms-3/9ccd5a2792c92bfe7038d1b197f386ee/transformed/core-1.13.1/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /home/tobby/.gradle/caches/transforms-3/ac3d2a92465ebddbf115b9473330f9a2/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92

@@ -1,0 +1,100 @@
+---
+# Matrix Synapse Deployment
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: synapse
+  namespace: matrix
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: synapse
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 0
+  template:
+    metadata:
+      labels:
+        app: synapse
+      annotations:
+        prometheus.io/scrape: "true"
+        prometheus.io/port: "9090"
+        prometheus.io/path: "/metrics"
+    spec:
+      containers:
+        - name: synapse
+          image: matrixdotorg/synapse:v1.99.0
+          ports:
+            - containerPort: 8008
+              name: client
+            - containerPort: 8009
+              name: replication
+            - containerPort: 9090
+              name: metrics
+          env:
+            - name: SYNAPSE_CONFIG_PATH
+              value: /etc/synapse/homeserver.yaml
+            - name: SYNAPSE_CONFIG_DIR
+              value: /var/lib/synapse
+            - name: PYTHONUNBUFFERED
+              value: "1"
+          envFrom:
+            - secretRef:
+                name: synapse-secrets
+          volumeMounts:
+            - name: synapse-config
+              mountPath: /etc/synapse
+              readOnly: true
+            - name: synapse-data
+              mountPath: /var/lib/synapse
+          resources:
+            requests:
+              cpu: 500m
+              memory: 512Mi
+            limits:
+              cpu: 2000m
+              memory: 2Gi
+          readinessProbe:
+            httpGet:
+              path: /_matrix/client/versions
+              port: 8008
+            initialDelaySeconds: 10
+            periodSeconds: 10
+            timeoutSeconds: 5
+          livenessProbe:
+            httpGet:
+              path: /_matrix/client/versions
+              port: 8008
+            initialDelaySeconds: 30
+            periodSeconds: 30
+            timeoutSeconds: 10
+      volumes:
+        - name: synapse-config
+          configMap:
+            name: synapse-config
+        - name: synapse-data
+          emptyDir: {}
+
+---
+# Synapse Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: synapse
+  namespace: matrix
+spec:
+  selector:
+    app: synapse
+  ports:
+    - port: 8008
+      targetPort: 8008
+      name: client
+    - port: 8009
+      targetPort: 8009
+      name: replication
+    - port: 9090
+      targetPort: 9090
+      name: metrics

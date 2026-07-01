@@ -1,0 +1,13 @@
+# Matrix Synapse K8s 部署配置
+# 版本: v1.0
+# 日期: 2026-06-09
+# Synapse版本: matrixdotorg/synapse:v1.99.0
+
+---
+# Namespace
+apiVersion: v1
+kind: Namespace
+metadata:
+  name: matrix
+  labels:
+    istio-injection: enabled  # 自动注入Istio sidecar

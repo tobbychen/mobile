@@ -1,0 +1,77 @@
+---
+# Redis for Synapse caching
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: synapse-redis
+  namespace: matrix
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: synapse-redis
+  template:
+    metadata:
+      labels:
+        app: synapse-redis
+      annotations:
+        sidecar.istio.io/inject: "false"  # Redis不需要sidecar
+    spec:
+      containers:
+        - name: redis
+          image: redis:7-alpine
+          ports:
+            - containerPort: 6379
+              name: redis
+          command:
+            - redis-server
+            - --appendonly
+            - "yes"
+            - --maxmemory
+            - 256mb
+            - --maxmemory-policy
+            - allkeys-lru
+          volumeMounts:
+            - name: redis-data
+              mountPath: /data
+          resources:
+            requests:
+              cpu: 50m
+              memory: 128Mi
+            limits:
+              cpu: 200m
+              memory: 512Mi
+      volumes:
+        - name: redis-data
+          persistentVolumeClaim:
+            claimName: synapse-redis-pvc
+
+---
+# Redis Service
+apiVersion: v1
+kind: Service
+metadata:
+  name: synapse-redis
+  namespace: matrix
+spec:
+  selector:
+    app: synapse-redis
+  ports:
+    - port: 6379
+      targetPort: 6379
+      name: redis
+
+---
+# Redis PVC
+apiVersion: v1
+kind: PersistentVolumeClaim
+metadata:
+  name: synapse-redis-pvc
+  namespace: matrix
+spec:
+  accessModes:
+    - ReadWriteOnce
+  resources:
+    requests:
+      storage: 1Gi
+  storageClassName: standard

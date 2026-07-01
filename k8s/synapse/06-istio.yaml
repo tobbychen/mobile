@@ -1,0 +1,41 @@
+---
+# Istio Gateway
+apiVersion: networking.istio.io/v1beta1
+kind: Gateway
+metadata:
+  name: matrix-gateway
+  namespace: matrix
+spec:
+  selector:
+    istio: ingressgateway  # 使用istio-system的ingressgateway
+  servers:
+    - port:
+        number: 80
+        name: http
+        protocol: HTTP
+      hosts:
+        - "matrix.company.internal"
+        - "matrix.testdns.com"
+
+---
+# Istio VirtualService
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: matrix
+  namespace: matrix
+spec:
+  hosts:
+    - "matrix.company.internal"
+    - "matrix.testdns.com"
+  gateways:
+    - matrix-gateway
+  http:
+    - match:
+        - uri:
+            prefix: "/"
+      route:
+        - destination:
+            host: synapse.matrix.svc.cluster.local
+            port:
+              number: 8008

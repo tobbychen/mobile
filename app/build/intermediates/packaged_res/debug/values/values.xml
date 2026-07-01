@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="black">#FF000000</color>
+    <color name="purple_500">#FF1976D2</color>
+    <color name="purple_700">#FF1565C0</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="app_name">Enterprise</string>
+    <style name="Theme.Enterprise" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor" ns1:targetApi="l">@color/purple_500</item>
+    </style>
+</resources>
